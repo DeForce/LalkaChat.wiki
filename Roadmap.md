@@ -20,6 +20,7 @@ Modules for customization
 * Mentions - Marks messages that addressed to you **[Done]**
 * Voting - Create various polls [Not Planned Yet]
 * Sound Trigger - Allows viewers to trigger sounds or by shortcuts **[Planned in 0.4.0]**
+* Perks - Chatters will gain powers for limited time **[Not Planned Yet]**
 
 LalkaChat Internals:
 * AutoUpdater - **[Planned in 0.5.0]**
