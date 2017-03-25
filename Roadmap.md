@@ -1,0 +1,24 @@
+Current Roadmap:
+
+Chats to read:
+* Peka2TV - Done
+* GoodGame - Done
+* Twitch.TV - Done
+* Beam.pro - Planned in 0.4.0
+* Hitbox - Not planned yet
+* Livecoding - Planned in 0.4.0
+* Youtube - Not planned yet
+* Cybergame - Planned in 0.4.0
+* Azubu - Not planned yet
+
+Modules for customization
+* Levels - Shows cool icons for chatters. [Done]
+* Blacklist - Allows to hide/block certain words/usernames [Done]
+* Cloud2Butt - Changes words [Done]
+* Dwarf Fortress - Writes down names according to prefixes [Done]
+* Logger - Logs all events to file [Done]
+* Mentions - Marks messages that addressed to you [Done]
+* Voting - Create various polls [Not Planned Yet]
+* Sound Trigger - Allows viewers to trigger sounds or by shortcuts [Planned in 0.4.0]
+
+
