@@ -21,4 +21,5 @@ Modules for customization
 * Voting - Create various polls [Not Planned Yet]
 * Sound Trigger - Allows viewers to trigger sounds or by shortcuts **[Planned in 0.4.0]**
 
-
+LalkaChat Internals:
+* AutoUpdater - **[Planned in 0.5.0]**
