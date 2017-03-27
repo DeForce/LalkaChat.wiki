@@ -5,11 +5,12 @@ Chats to read:
 * GoodGame - **Done**
 * Twitch.TV - **Done**
 * Beam.pro - **Planned in 0.4.0**
-* Hitbox - Not planned yet
+* Hitbox - **Planned in 0.4.0**
 * Livecoding - **Planned in 0.4.0**
 * Youtube - Not planned yet
 * Cybergame - **Planned in 0.4.0**
 * Azubu - Not planned yet
+* VK - **Planned in 0.4.0**
 
 Modules for customization
 * Levels - Shows cool icons for chatters. **[Done]**
