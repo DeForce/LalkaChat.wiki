@@ -25,3 +25,4 @@ Modules for customization
 
 LalkaChat Internals:
 * AutoUpdater - **[Planned in 0.5.0]**
+* Style Preview - **[Planned in 0.5.0]**
